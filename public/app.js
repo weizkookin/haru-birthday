@@ -1,6 +1,6 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 // 請填入 Supabase Project URL、anon/publishable key、賣貨便網址與主辦方 Email
-const const URL='https://prxaycanvxxgvadplrae.supabase.co', KEY='sb_publishable_Dz5yQLpi_1GXBz3ky-CZnw_7KkKoPcU', SHOP='YOUR_SELLER_URL';
+const URL='https://prxaycanvxxgvadplrae.supabase.co', KEY='sb_publishable_Dz5yQLpi_1GXBz3ky-CZnw_7KkKoPcU', SHOP='YOUR_SELLER_URL';
 const ADMIN_EMAIL='YOUR_ADMIN_EMAIL';
 const ready=!URL.startsWith('YOUR_')&&!KEY.startsWith('YOUR_');
 const sb=ready?createClient(URL,KEY):null;let user=null,profile=null;
